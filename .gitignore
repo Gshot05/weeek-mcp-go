@@ -1,0 +1,24 @@
+# Build output
+/weeek-mcp
+/weeek-mcp-go
+/weeek-mcp.exe
+/weeek-mcp-go.exe
+/bin/
+/dist/
+*.test
+coverage.out
+
+# Local configuration and credentials
+.env
+.env.*
+/start.sh
+/.mcp.json
+/mcp.json
+/opencode.json
+/opencode.jsonc
+/config.*
+*.pem
+*.key
+
+# Local files
+.DS_Store
